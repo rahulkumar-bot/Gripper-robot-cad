@@ -1,0 +1,1 @@
+# Gripper v2.0 - Mechanical Claw Design A 3D printable robotic gripper with gear mechanism. ## Files - `Griper_2_0.stl` — 3D model (print-ready) - Preview image included ## How to print - Material: PLA or PETG - Infill: 30% - Supports: Yes
